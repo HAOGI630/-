@@ -1,0 +1,45 @@
+import { StageData } from './types';
+
+export const stages: StageData[] = [
+  {
+    id: 'samana',
+    chapter: '第 1 卷',
+    title: '番仔楼介绍',
+    subtitle: 'LEAVING HOME',
+    firstLetter: '悉',
+    description: '达多知道，他必须离开。父亲的宫殿是舒适的，但不是他的归宿。他看着月光下的恒河，心中燃起了寻道的渴求。',
+    quote: '我不满足。我的灵魂在寻找，我的容器需要被填满。',
+    tasks: ['放弃王位尊荣与安逸', '在森林中苦修中断绝肉身妄念', '通过一切破空寻得无我之境'],
+    coverImage: 'https://images.unsplash.com/photo-1544253303-3112bd081c7e?auto=format&fit=crop&q=80&w=800',
+  },
+  {
+    id: 'animism',
+    chapter: '第 2 卷',
+    title: '万物皆有灵',
+    subtitle: 'THE AWARENESS',
+    firstLetter: '世',
+    description: '界在他的眼中变样了。蓝色的山峦，金色的河谷不再是幻象，而正是真理本身。',
+    quote: '色彩是美丽的，是红的；河水就是河水，不是一个幻影。',
+    tasks: ['告别教条寻理与神佛指引', '面对流水磐石审视万物真理', '妥协感官抛离对抗迎接自然']
+  },
+  {
+    id: 'worldly',
+    chapter: '第 3 卷',
+    title: '亲历红尘',
+    subtitle: 'THE WORLD',
+    firstLetter: '他',
+    description: '步入尘世，体验了爱情、财富和权力。在俗世的沉浮中，他尝尽了欲望的甜美与苦涩。',
+    quote: '大多数人仿佛一片落叶，在空中翻滚、飘摇。',
+    tasks: ['感受爱恋欲望与权柄之重', '经历失去痛苦与轮回之苦', '在厌倦中醒悟抛弃一切']
+  },
+  {
+    id: 'river',
+    chapter: '第 4 卷',
+    title: '河水之歌',
+    subtitle: 'THE RIVER',
+    firstLetter: '他',
+    description: '再次站在河边。河水在笑。在歌唱。他将所有的痛苦、欢欣与思念都汇入那一缕永恒的波纹中。',
+    quote: '这一条河有成千上万的声音，但它们最终合而为一，那就是：唵。',
+    tasks: ['倾听水声汇合与时间交响', '感悟生死轮回与万物合一', '最终获得平静与终极智慧']
+  }
+];
