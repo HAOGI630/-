@@ -1,5 +1,13 @@
 import { StageData } from './types';
 
+export const bookThemes = [
+  { cover: "#1C1E1D", spine: "#111211", bg: "#CDE2C8", text: "#1F2922" }, // Pieces of the Action style
+  { cover: "#33516E", spine: "#233A52", bg: "#BEE6E8", text: "#1A3245" }, // Flying Car style
+  { cover: "#3C2825", spine: "#251816", bg: "#753930", text: "#F3E3D3" }, // Big Score style
+  { cover: "#D9C8A9", spine: "#C5B28D", bg: "#2C2A28", text: "#F8F6F0" }, // Vintage Cream
+  { cover: "#9FA99D", spine: "#8B9689", bg: "#EAE6DB", text: "#33312E" }  // Faded Sage
+];
+
 export const stages: StageData[] = [
   {
     id: 'samana',
@@ -41,5 +49,15 @@ export const stages: StageData[] = [
     description: '再次站在河边。河水在笑。在歌唱。他将所有的痛苦、欢欣与思念都汇入那一缕永恒的波纹中。',
     quote: '这一条河有成千上万的声音，但它们最终合而为一，那就是：唵。',
     tasks: ['倾听水声汇合与时间交响', '感悟生死轮回与万物合一', '最终获得平静与终极智慧']
+  },
+  {
+    id: 'heritage',
+    chapter: '第 5 卷',
+    title: '华侨精神',
+    subtitle: 'THE HERITAGE',
+    firstLetter: '岁',
+    description: '月流转，远赴重洋的先辈将汗水与乡愁化作了一座座精美的番仔楼，成为了坚韧不拔的象征。',
+    quote: '树高千尺，叶落归根。',
+    tasks: ['理解华侨下南洋的艰辛', '感受中西合璧的建筑美学', '传承先辈坚韧的拼搏精神']
   }
 ];

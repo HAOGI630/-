@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 
 interface Props {
   onStart: () => void;
+  key?: React.Key;
 }
 
 export default function StartScreen({ onStart }: Props) {

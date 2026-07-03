@@ -7,8 +7,33 @@
 }
 
 @layer utilities {
-  .bg-minnan {
-    background-color: #8C473A;
-    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cpath fill='%23ffffff' fill-opacity='0.04' d='M30 0l30 30-30 30L0 30z'/%3E%3Cpath stroke='%23ffffff' stroke-opacity='0.1' stroke-width='1' d='M30 10l20 20-20 20-20-20z'/%3E%3Cpath stroke='%23ffffff' stroke-opacity='0.08' stroke-width='1' d='M30 20l10 10-10 10-10-10z'/%3E%3Ccircle cx='30' cy='30' r='4' fill='%23ffffff' fill-opacity='0.1'/%3E%3C/g%3E%3C/svg%3E");
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  /* Custom horizontal scrollbar for MainMenu */
+  .custom-h-scrollbar::-webkit-scrollbar {
+    height: 8px;
+  }
+  .custom-h-scrollbar::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+  }
+  .custom-h-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+  }
+  .custom-h-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.5);
   }
 }
+
+html, body {
+  overflow-y: hidden;
+  height: 100%;
+}
+
